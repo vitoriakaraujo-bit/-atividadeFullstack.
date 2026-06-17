@@ -1,1 +1,4 @@
 -projeto de controle de versoes
+Responsável: vitoria keully
+Curso: Programador FullStack
+
