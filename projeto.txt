@@ -2,3 +2,7 @@
 Responsável: vitoria keully
 Curso: Programador FullStack
 
+Cronograma:
+- Levantamento de requisitos
+- Desenvolvimento
+- Testes
